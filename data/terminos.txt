@@ -1,0 +1,32 @@
+# Banco de términos: PALABRA|definición
+# La palabra va en mayúsculas, sin tildes ni eñe. Las líneas que empiezan con # se ignoran.
+PROGRAMA|Conjunto de instrucciones que le indican a un computador qué tareas realizar.
+VARIABLE|Espacio con nombre en la memoria donde un programa guarda un dato que puede cambiar.
+FUNCION|Bloque de código con nombre que realiza una tarea y puede reutilizarse.
+BUCLE|Estructura que repite un conjunto de instrucciones mientras se cumpla una condición.
+CONSOLA|Ventana de texto donde se escriben comandos y se ven los resultados de un programa.
+ALGORITMO|Serie ordenada de pasos para resolver un problema.
+COMPILADOR|Programa que traduce el código fuente a lenguaje de máquina.
+INTERFAZ|Medio por el cual una persona interactúa con un sistema o un programa.
+CLASE|Plantilla que define los datos y comportamientos de un tipo de objeto.
+OBJETO|Elemento que agrupa datos y funciones y se crea a partir de una clase.
+METODO|Función que pertenece a una clase o a un objeto.
+HERENCIA|Mecanismo por el cual una clase reutiliza las características de otra.
+ARREGLO|Colección ordenada de elementos a los que se accede por su posición.
+CADENA|Secuencia de caracteres, como una palabra o una frase.
+ENTERO|Tipo de dato para números sin parte decimal.
+BOOLEANO|Tipo de dato que solo puede ser verdadero o falso.
+REPOSITORIO|Lugar donde se almacena un proyecto junto con el historial de sus cambios.
+DEPURACION|Proceso de encontrar y corregir errores en un programa.
+LENGUAJE|Conjunto de reglas y palabras con las que se escriben programas.
+SOFTWARE|Conjunto de programas y datos que hacen funcionar un computador.
+SISTEMA|Conjunto de partes que trabajan juntas para cumplir un objetivo.
+TECLADO|Dispositivo de entrada con teclas para escribir texto y dar órdenes.
+PANTALLA|Dispositivo de salida que muestra imágenes y texto.
+MEMORIA|Componente donde el computador guarda datos de forma temporal para trabajar con ellos.
+PROCESADOR|Componente que ejecuta las instrucciones y realiza los cálculos del computador.
+RED|Conjunto de dispositivos conectados que pueden intercambiar información.
+ARCHIVO|Conjunto de datos guardado con un nombre en un dispositivo de almacenamiento.
+CARPETA|Contenedor que sirve para organizar archivos y otras carpetas.
+USUARIO|Persona que utiliza un sistema, un programa o un dispositivo.
+CONTRASENA|Clave secreta que sirve para comprobar la identidad y proteger una cuenta.
